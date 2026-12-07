@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: sample
-          image: DOCKERHUB_USERNAME/sample:latest
+          image: venkyy77/sample:latest
           imagePullPolicy: Always
           ports:
             - name: http

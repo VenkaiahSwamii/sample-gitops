@@ -7,8 +7,8 @@ resources:
   - ../../base
 
 images:
-  - name: DOCKERHUB_USERNAME/sample
-    newName: DOCKERHUB_USERNAME/sample
+  - name: venkyy77/sample
+    newName: venkyy77/sample
     newTag: v1.0.0
 
 replicas:
