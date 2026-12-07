@@ -1,0 +1,16 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: sample-dev
+
+resources:
+  - ../../base
+
+images:
+  - name: DOCKERHUB_USERNAME/sample
+    newName: DOCKERHUB_USERNAME/sample
+    newTag: dev
+
+replicas:
+  - name: sample
+    count: 1
